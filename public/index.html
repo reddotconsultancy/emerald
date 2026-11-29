@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paramount</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <span class="brand">Paramount</span>
+    <nav>
+      <button data-view="select" class="on">Select</button>
+      <button data-view="cashier">Cashier</button>
+      <button data-view="orders">Orders</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="select">
+      <div class="bar">
+        <span id="count">0 selected</span>
+        <button id="clear" class="ghost">Clear</button>
+      </div>
+      <div id="grid" class="grid"></div>
+
+      <aside class="panel">
+        <h2>Package</h2>
+        <div id="packages" class="packages"></div>
+        <h2>Customer</h2>
+        <input id="name" placeholder="Name">
+        <input id="phone" placeholder="WhatsApp number" inputmode="tel">
+        <input id="email" placeholder="Email" type="email">
+        <p id="err" class="err"></p>
+        <button id="send" class="primary">Send to cashier</button>
+      </aside>
+    </section>
+
+    <section id="cashier" hidden>
+      <div id="queue" class="list"></div>
+    </section>
+
+    <section id="orders" hidden>
+      <div id="all" class="list"></div>
+    </section>
+  </main>
+
+  <div id="viewer" hidden><img alt=""></div>
+  <script src="app.js"></script>
+</body>
+</html>

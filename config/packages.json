@@ -1,0 +1,6 @@
+[
+  { "id": "p2", "name": "2 photos", "photos": 2, "price": 100 },
+  { "id": "p4", "name": "4 photos", "photos": 4, "price": 150 },
+  { "id": "p6", "name": "6 photos", "photos": 6, "price": 200 },
+  { "id": "p10", "name": "10 photos", "photos": 10, "price": 300 }
+]

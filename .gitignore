@@ -1,0 +1,6 @@
+data/
+output/*
+!output/.gitkeep
+photos/incoming/*
+!photos/incoming/.gitkeep
+node_modules/
